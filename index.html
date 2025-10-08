@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sandro Botticelli — Renaissance Master</title>
+  <meta name="description" content="A crisp, modern mini-site about Sandro Botticelli: life, art, timeline, and gallery.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preload" href="images/birth_of_venus.svg" as="image">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container inner">
+      <div class="brand">
+        <div class="logo"></div>
+        <span>Botticelli</span>
+      </div>
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#learn">Learn</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <span class="badge">Renaissance</span>
+      <h1>Sandro Botticelli</h1>
+      <p>Painter of lyrical mythologies and refined portraits in 15th‑century Florence. His <em>Birth of Venus</em> and <em>Primavera</em> are icons of the Early Renaissance—blending classical poetry, elegant line, and shimmering tempera technique.</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="section">
+      <div class="container grid grid-2">
+        <div class="card">
+          <h2>Who was Botticelli?</h2>
+          <p><strong>Sandro Botticelli</strong> (c. 1445–1510) was a Florentine painter whose graceful line and poetic imagination defined a distinct strand of Renaissance art. Trained in the workshop system and influenced by <em>Fra Filippo Lippi</em>, he became sought‑after by powerful patrons including the <em>Medici</em>.</p>
+          <p>He worked in egg tempera on panel and fresco, excelling at allegorical subjects drawn from classical literature as well as devotional images. In later years he produced visionary works including the <em>Mystical Nativity</em> and illustrations for Dante’s <em>Divine Comedy</em>.</p>
+          <div class="quote">“Beauty is born where line becomes music.”</div>
+        </div>
+        <div class="card">
+          <h2>Key Themes & Techniques</h2>
+          <ul>
+            <li>Elegant, rhythmic contour lines</li>
+            <li>Mythological allegories with humanist symbolism</li>
+            <li>Tempera luminosity and decorative pattern</li>
+            <li>Poised figures and flowing drapery</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <div class="container">
+        <h2>Gallery</h2>
+        <div class="grid grid-3 gallery">
+          <figure class="card">
+            <img src="images/birth_of_venus.svg" alt="The Birth of Venus" data-caption="The Birth of Venus (1480s)">
+            <figcaption><em>The Birth of Venus</em> (1480s)</figcaption>
+          </figure>
+          <figure class="card">
+            <img src="images/primavera.svg" alt="Primavera" data-caption="Primavera (c. 1480)">
+            <figcaption><em>Primavera</em> (c. 1480)</figcaption>
+          </figure>
+          <figure class="card">
+            <img src="images/adoration_of_magi.svg" alt="Adoration of the Magi" data-caption="Adoration of the Magi (c. 1475)">
+            <figcaption><em>Adoration of the Magi</em> (c. 1475)</figcaption>
+          </figure>
+          <figure class="card">
+            <img src="images/mystical_nativity.svg" alt="Mystical Nativity" data-caption="Mystical Nativity (1500)">
+            <figcaption><em>Mystical Nativity</em> (1500)</figcaption>
+          </figure>
+          <figure class="card">
+            <img src="images/portrait_young_man.svg" alt="Portrait of a Young Man" data-caption="Portrait of a Young Man (c. 1480)">
+            <figcaption><em>Portrait of a Young Man</em> (c. 1480)</figcaption>
+          </figure>
+          <figure class="card">
+            <img src="images/map_of_hell.svg" alt="Map of Hell" data-caption="Map of Hell (Dante)">
+            <figcaption><em>Map of Hell</em> (Dante)</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="timeline" class="section">
+      <div class="container">
+        <h2>Timeline</h2>
+        <div class="card timeline">
+          <div class="tl-item"><strong>c. 1445</strong> — Born Alessandro di Mariano di Vanni Filipepi in Florence.</div>
+          <div class="tl-item"><strong>c. 1460s</strong> — Apprentices under Fra Filippo Lippi; early devotional works.</div>
+          <div class="tl-item"><strong>1470s</strong> — Establishes his own workshop; Medici patronage grows.</div>
+          <div class="tl-item"><strong>c. 1475–1485</strong> — Paints mythological masterpieces including <em>Primavera</em> and <em>The Birth of Venus</em>.</div>
+          <div class="tl-item"><strong>1490s</strong> — Florence’s religious turmoil shifts tastes; later style turns more austere.</div>
+          <div class="tl-item"><strong>1500–1505</strong> — Produces <em>Mystical Nativity</em> and Dante illustrations.</div>
+          <div class="tl-item"><strong>1510</strong> — Dies in Florence.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="learn" class="section">
+      <div class="container grid grid-2">
+        <div class="card">
+          <h2>Explore Further</h2>
+          <p>Swap the placeholder images with real artwork files by replacing the SVGs in <code>/images</code>. You can also add new works by cloning a gallery card.</p>
+          <ol>
+            <li>Put your image in <code>images/</code></li>
+            <li>Update the <code>src</code>, <code>alt</code>, and caption</li>
+            <li>Done — the modal lightbox picks it up automatically</li>
+          </ol>
+        </div>
+        <div class="card">
+          <h2>One‑Question Quiz</h2>
+          <form id="quizForm">
+            <label for="q1"><strong>Q:</strong> Name one famous Botticelli painting featuring a sea‑born goddess.</label>
+            <input id="q1" name="q1" required placeholder="Type your answer…" style="width:100%;padding:.6rem;margin:.5rem 0;border:1px solid #e1d7c9;border-radius:10px">
+            <button type="submit" style="padding:.6rem 1rem;border-radius:999px;background:linear-gradient(145deg,var(--brand),var(--brand-2));color:white;border:none;font-weight:700;cursor:pointer">Check</button>
+          </form>
+          <p id="quizResult" style="margin:.75rem 0 0;color:var(--muted)"></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div>Made with ❤️ for art history fans. Educational content; dates are approximate.</div>
+    </div>
+  </footer>
+
+  <div id="imgModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <img id="modalImg" src="" alt="Artwork">
+      <div class="modal-caption" id="modalCap"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
